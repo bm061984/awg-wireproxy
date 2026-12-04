@@ -454,7 +454,7 @@ func (d VirtualTun) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 				buf.WriteString(peer)
 				continue
 			}
-			if pair[0] == "private_key" || pair[0] == "preshared_key" {
+			if pair[0] == "private_key" || pair[0] == "preshared_key" || pair[0] == "header_protection_key" {
 				pair[1] = "REDACTED"
 			}
 			buf.WriteString(pair[0])
